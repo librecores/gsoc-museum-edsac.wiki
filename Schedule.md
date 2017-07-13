@@ -1,4 +1,4 @@
-== Wednesday 6th September (9:00 to 17:00)
+## Wednesday 6th September (9:00 to 17:00)
 * Set up lecture
 * Set up MyStorm (may need to do along side lecture)
 * LED flash exercise
@@ -11,7 +11,7 @@
 * UART receiver lecture
 * UART receiver exercise
 
-== Thursday 7th September (9:00 to 17:00)
+## Thursday 7th September (9:00 to 17:00)
 * Introduction to EDSAC sim lecture
 * EDSAC sim practice
 * Lecture on peripheral1 & program1
@@ -25,7 +25,7 @@
 * Subroutine library exercise
 * Subroutine use exercise
 
-== Friday 8th September (9:00 to 12:00)
+## Friday 8th September (9:00 to 12:00)
 * 1950 and after (newer computers) lecture
 * Attempt to add newer features to sim
 * Thank you lecture (maybe followed be EDSAC reconstruction videos)
