@@ -24,3 +24,4 @@
 * Thank you lecture (maybe followed be EDSAC reconstruction videos)
 
 ![Schedule](https://github.com/librecores/gsoc-museum-edsac/blob/peter_dan_mary/Screenshot%20from%202017-07-14%2009-50-47.png)
+As of 14th July 2017 10:08
