@@ -23,4 +23,4 @@
 * Attempt to add newer features to sim
 * Thank you lecture (maybe followed be EDSAC reconstruction videos)
 
-![[schedule.png]](https://github.com/schedule.png)
+![Schedule](https://github.com/librecores/gsoc-museum-edsac/blob/peter_dan_mary/schedule.png)
