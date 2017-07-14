@@ -1,5 +1,3 @@
-# Project task plan
-
 ## Peter:
 * Order all components
 * Get hold of photo-diodes or photo-resistor (done)
