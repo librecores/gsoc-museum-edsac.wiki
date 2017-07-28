@@ -31,3 +31,8 @@ There were 32 delay lines. How to emulate:
 * Next clk pulse read next i/p pin and send o/p pin
 
 The wire delay needs to be long enough to be able to have 35 bits. Can I use another Arduino connected to the wire to read the input, store in an array (queue) and send out the next to the main Arduino? This wire Arduino would be on the same clock so every time it changed the Arduino would pop the next o/p off the queue.
+
+Level shifter:
+* Bidirectional or two unidirectional?
+* Able to build using common emitter configuration
+* Use a 6 bit one. What can use 6th bit for?
