@@ -36,4 +36,4 @@
 * Update gantt chart daily
 
 ## Gantt
-!(https://github.com/librecores/gsoc-museum-edsac/wiki/Project-task-plan/gantt3.png)
+![gantt2](https://github.com/librecores/gsoc-museum-edsac/wiki/Project-task-plan/gantt3.png)
