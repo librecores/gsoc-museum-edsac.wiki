@@ -34,3 +34,6 @@
 * Prepare for the worst (see risk assessment)
 * Update risk assessment when needed
 * Update gantt chart daily
+
+## Gantt
+!(https://github.com/librecores/gsoc-museum-edsac/wiki/Project-task-plan/gantt3.png)
