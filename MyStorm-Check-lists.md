@@ -8,9 +8,9 @@ The labels correspond to who is doing what:
 * Dan == orange
 
 What is needed at the Chiphack?
-* 80x UART --> Do we have enough? Must be counted.
+* 80x UART --> Do we have enough? Must be counted.   (Must buy all)
 * Boards (bring some spares)
-* 80x Breadboards
+* 80x Breadboards   (Have 60)
 * LEDs --> lots and lots
 * Internet connection for all or download all tutorials in a pdf on a memory stick before hand?
 
