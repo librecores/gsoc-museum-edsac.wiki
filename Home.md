@@ -9,3 +9,8 @@ The main engineering work is by Hatim Kanchwala of the Indian Insitute of Techno
 ## Collaborators
 
 Collaborators are Mary Bennett, Peter Bennett and Dan Gorringe of Embecosm, who are incorporating Hatim's design into the ChipHack workshop to take place 6-8 September 2017 and are also building modern analogues of the hardware peripherals (mercury delay lines, teleprinter, paper tape reader, initial order switch bank).
+
+## Chip Hack
+
+The EDSAC program is being used on the second and third day of Chip Hack. The program for these two days includes using the program on a MyStorm board to recreate the prime numbers program, the recreation of peripherals in a cheap and easy way so that schools can make them too, and a variety of talks on EDSAC. 
+For more information go to: <https://github.com/embecosm/chiphack>
