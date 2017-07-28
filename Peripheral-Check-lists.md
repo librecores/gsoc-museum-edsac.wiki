@@ -21,3 +21,13 @@ For Chip hack bring along:
 * Box of spare components: op amps (blow very easily), capacitors, resisters, chips, etc
  --> Any spares already bought as well as assorted box of resisters and capacitors
 * Soldering set for a quick fix up (not for participants use?)
+*
+There were 32 delay lines. How to emulate:
+* Use one i/p & one o/p pin for FPGA
+* Use one i/p & one o/p pin for an audio signal along a wire
+* One clk pulse read i/p pin & send o/p pin
+* Find the next output frequency
+* Convert input into binary if asked
+* Next clk pulse read next i/p pin and send o/p pin
+
+The wire delay needs to be long enough to be able to have 35 bits. Can I use another Arduino connected to the wire to read the input, store in an array (queue) and send out the next to the main Arduino? This wire Arduino would be on the same clock so every time it changed the Arduino would pop the next o/p off the queue.
