@@ -7,6 +7,6 @@ Mary, Dan, Peter has a talk. --> 15min Talk been booked.
 * Peter: Assembling peripherals
 * Dan: Some on LED tutorials and some on UART tutorials
 * Mary: Interfacing peripherals & introducing it
--_*
-Links to presentation:
--_*
+---
+Links to presentation: <>
+---
