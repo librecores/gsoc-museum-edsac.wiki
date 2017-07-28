@@ -1,0 +1,4 @@
+For Day one: <https://trello.com/b/FWvabeS0/day-one>
+---
+What is needed at the Chiphack?
+* 80x UART --> Do we have enough
