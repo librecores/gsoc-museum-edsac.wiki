@@ -11,8 +11,8 @@ The first part of the circuit is a band pass circuit, depends on microphone.
 * Step 1: get clock working
 * Step 2: check Arduino can be used as counter
 * Step 3: discuss and research a revised design if not
-* Step 4: build voltage tap
-* Step 5: set up microphone and speaker in a tube
+* Step 4: build voltage tap  (DONE)
+* Step 5: set up microphone and speaker in a tube (3D print)
 * Step 6: make band pass filter (with inverter) -> requires amplified output of over 2v
 * Step 7: build output amplifier
 * Step 8: test all so far works
