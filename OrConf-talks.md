@@ -1,4 +1,4 @@
-Hatim has a talk. Can ask other 3 to talk as well. Been booked??
+Hatim has a talk. Can ask other 3 to talk as well. 20 min talk has been booked.
 * Paper
 
 
