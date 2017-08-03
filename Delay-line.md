@@ -27,3 +27,19 @@ There are some problems that will be faced:
 * Tube too slow (Only send 72-x bits into the tube and store x bits on the Arduino)
 * Tube too fast (Arduino can have a buffer or can build a buffer circuit)
 * Voltages (have not worked out specific values, my have too many drops and require multiple battery packs)
+
+Arduino pins:
+* pin0: RX
+* pin1: TX
+* pin2: Speaker
+* pin3: 
+* pin4: Microphone
+* pin5: Frequency test
+* pin6:
+* pin7:
+* pin8:
+* pin9: CLK
+* pin10: counter
+* pin11:
+* pin12:
+* pin13: test LED 
