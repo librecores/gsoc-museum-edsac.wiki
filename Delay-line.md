@@ -8,11 +8,13 @@ Require a clock with this frequency, will use a NOR gate clock circuit (resister
 The first part of the circuit is a band pass circuit, depends on microphone.
 
 ## Plan
-* Step 1: get clock working
-* Step 2: check Arduino can be used as counter
-* Step 3: discuss and research a revised design if not
+* Step 1: get clock working (DONE)
+* Step 2: check Arduino can be used as counter (DONE)
+* Step 3: discuss and research a revised design if not (NOT NEEDED)
 * Step 4: build voltage tap  (DONE)
-* Step 5: set up microphone and speaker in a tube (3D print)
+* Step 5: set up microphone and speaker in a tube (3D print) (DONE)
+* Step 5.5: Buy lm741s and voltage shifter (End of Thur 3rd Aug)
+* Step 5.8: Write blog post about so far
 * Step 6: make band pass filter (with inverter) -> requires amplified output of over 2v
 * Step 7: build output amplifier
 * Step 8: test all so far works
@@ -37,9 +39,9 @@ Arduino pins:
 * pin5: Frequency test
 * pin6:
 * pin7:
-* pin8:
+* pin8: Reset
 * pin9: CLK
-* pin10: counter
-* pin11:
+* pin10: counter 10
+* pin11: counter 2
 * pin12:
 * pin13: test LED 
