@@ -1,6 +1,7 @@
 5 resisters change the output of 5 circuits with the amount of reflection of the paper (BLACK or WHITE). An arduino has 6 inputs; one for each of the circuits and one for the FPGA error signal. It has 1 5 bit output for the binary values of the circuits.
 
 The aim of this program is to detect massive changes in input for each circuit and translate into binary. To do this a series of image detection algorithms will be researched to find the most accurate.
+
 ---
 To do list:
 * Step 1: Research algorithms
@@ -17,3 +18,14 @@ Possible algorithms:
 
 Wanted input:
 * Need to check
+
+---
+Psudo-code for one:
+* matrix = {1, 0, -1}
+* Read in next bit
+* Save to 3x1 array
+* Find dot product of array & matrix
+* If dot is neg == new bit is an edge
+* Return bit stuff
+* Ignore next 2??
+* Loop
